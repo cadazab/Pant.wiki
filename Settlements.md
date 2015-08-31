@@ -8,7 +8,7 @@ In order to explain why the process has changed, here is a small diagram of the 
 2. The **Payee* goes to the **Sanctions search** process
 3. After, if the **payee** doesn't have problems with the process restrictions, goes to a special list that we will call **Clear list**.
 4. Afternoons the process to do the transactions of the day begins, first the process check if the name of the **Payee** is in the **Clear list**, if yes, perform the transaction, if not, cancel the transaction and send an email to the person who has release the payment.
-5. If the transaction was successful, and the check-box **Close Claim** was selected, close the claim.
+5. If the transaction was successful, and the check-box **Close Claim** was selected, the process close the claim.
 
  
 ## Perform a transafccion
