@@ -2,7 +2,7 @@
 
 In order to explain why the process has changed, here is a small diagram of the new workflow necessary in order to meet the requirement of **Sanctions Search**:
 
-
+![](https://github.com/cadazab/Pant/blob/master/images/workflow.jpg)
 
 1. Someone release a payment in IBS
 2. The **Payee** goes to the **Sanctions search** process
